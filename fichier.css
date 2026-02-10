@@ -1,0 +1,78 @@
+body{
+	font-family:Arial,sans-serif;
+	background-image:url(./images/NG4.png);
+	}
+	
+header{
+	background:#FC8E8B;
+	color:red;
+	height:100px;
+	padding:5px;
+	margin:1px;
+	border-radius:5%
+}
+header img{
+	width:200px;
+	height:50px;
+}
+nav{
+	height:20px;
+	padding:1rem;
+	margin:5px;
+	text-align:center;	
+}
+nav a{
+color:red;
+margin-right:30px;
+margin-left:20px;
+text-decoration:none;
+}
+
+section{
+	background:#e6e7e8;
+	padding:1rem;
+	margin:3px;
+	border-radius:5%;
+	width:790px;
+	float:center;
+}
+
+section,aside,section form{
+	display:inline-block;
+	text-align:center;
+}
+aside{
+	border-radius:5%;
+	width:210px;
+	background:#e6e7e8;
+	border-style:ridge;
+	float:right;
+	padding:1rem;
+}
+
+h4{
+	color:#000000;
+}
+	
+footer{
+	background:#FC8E8B;
+	text-align:center;
+	border-radius:5%
+	}
+
+.dg{
+	height:230px;
+	width:180px;
+	float:left;
+	vertical-align:top;
+	margin-top:6px;
+	margin-right:15px;
+	}
+
+table{
+	background-image: url(./images/fond_jaune.png);
+	text-align:center;
+	margin-left:100px;
+}
+
+	
